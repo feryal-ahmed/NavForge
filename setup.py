@@ -29,6 +29,7 @@ setup(
     },
     entry_points={
         'console_scripts': [
+        'costmap_node = navforge.costmap:main',
         ],
     },
 )
